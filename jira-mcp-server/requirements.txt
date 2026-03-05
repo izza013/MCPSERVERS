@@ -1,0 +1,8 @@
+# FastMCP - Simplified MCP Server Framework
+fastmcp>=0.1.0
+
+# Jira Python client
+jira>=3.5.0
+
+# Additional dependencies
+python-dotenv>=1.0.0
